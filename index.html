@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gwinnett Fellowship | House Church Network</title>
+  <meta name="description" content="A warm, relational, Jesus-centered house church network homepage concept." />
+
+  <!-- Instant local preload: prevents black hero before image loads -->
+  <link rel="preload" as="image" href="assets/hero-first.jpg" />
+  <link rel="preload" as="image" href="assets/logo-white.png" />
+  <link rel="preload" as="image" href="assets/hero-group.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Gwinnett Fellowship home">
+        <img src="assets/logo-white.png" alt="Gwinnett Fellowship" class="brand-logo" />
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#welcome">Come & See</a></li>
+        <li><a href="#expect">What To Expect</a></li>
+        <li><a href="#life">Our Life</a></li>
+        <li><a href="#kids">Kids & Families</a></li>
+        <li><a href="#visit">Contact</a></li>
+      </ul>
+
+      <a class="nav-cta" href="#visit">Visit a Gathering</a>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false"><span></span></button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-slider" aria-hidden="true">
+        <!-- First slide is already active in HTML and has a local background placeholder. No black gap on page open. -->
+        <div class="hero-slide is-active" style="background-image:url('assets/hero-first.jpg')">
+          <img src="https://acts242now.org/wp-content/uploads/2026/05/Image-10.jpeg" alt="" loading="eager" decoding="sync" />
+        </div>
+        <div class="hero-slide" style="background-image:url('assets/hero-group.jpg')">
+          <img src="https://acts242now.org/wp-content/uploads/2026/05/Image-19.jpg" alt="" loading="eager" decoding="async" />
+        </div>
+        <div class="hero-slide" style="background-image:url('assets/hero-women.jpg')">
+          <img src="https://acts242now.org/wp-content/uploads/2026/05/Image-12-765x1024.jpeg" alt="" loading="eager" decoding="async" />
+        </div>
+        <div class="hero-slide" style="background-image:url('assets/hero-outdoor.jpg')">
+          <img src="https://acts242now.org/wp-content/uploads/2026/05/Screenshot_20260427_140919_GroupMe.jpg" alt="" loading="eager" decoding="async" />
+        </div>
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-main" data-animate>
+          <div class="eyebrow">Gwinnett County House Church</div>
+          <h1 id="hero-title">You were created for <span>real relationship.</span></h1>
+          <p class="hero-copy">A simple, Jesus-centered house church family where people share meals, grow together, pray together, and learn to live Kingdom life together.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#visit">Visit a Gathering</a>
+            <a class="btn btn-light" href="#expect">What To Expect</a>
+          </div>
+        </div>
+
+        <div class="hero-bottom" data-animate>
+          <article class="quick-card">
+            <small>Who we are</small>
+            <strong>A Jesus-centered family</strong>
+            <p>Real people learning to know God and walk together.</p>
+          </article>
+          <article class="quick-card">
+            <small>What we do</small>
+            <strong>Gather in homes</strong>
+            <p>Meals, prayer, Scripture, conversation, and shared life.</p>
+          </article>
+          <article class="quick-card">
+            <small>Why it matters</small>
+            <strong>Known, not hidden</strong>
+            <p>People grow deeply when they are seen and loved.</p>
+          </article>
+          <article class="quick-card">
+            <small>Next step</small>
+            <strong>Come and see</strong>
+            <p>No pressure. Visit once, ask questions, and meet people.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gathering-strip" aria-label="Join a local gathering">
+      <div class="container strip-card" data-animate>
+        <div>
+          <span class="strip-kicker">Ready to take a simple next step?</span>
+          <h2>Join a gathering near you.</h2>
+          <p>Meet real people in Gwinnett County, share a meal, ask questions, and experience house church without pressure.</p>
+        </div>
+        <a class="btn" href="#visit">Plan Your First Visit</a>
+      </div>
+    </section>
+
+    <section id="welcome" class="welcome-section">
+      <div class="container welcome-grid">
+        <figure class="welcome-photo" data-animate>
+          <img src="assets/women.jpg" data-remote="https://acts242now.org/wp-content/uploads/2026/05/Image-12-765x1024.jpeg" alt="Smiling people gathered in a home" />
+          <figcaption class="welcome-note">
+            <strong>Come as you are</strong>
+            <p>You do not have to know all the answers. Just come and see what life together can look like.</p>
+          </figcaption>
+        </figure>
+
+        <div class="welcome-content" data-animate>
+          <article class="info-card featured">
+            <div class="eyebrow">Warm invitation</div>
+            <h2>Come and see.</h2>
+            <p>Many people are tired of performance-driven religion and disconnected church experiences. What we have found is simple but powerful: people grow deeply when they live life together in authentic community centered around Jesus.</p>
+          </article>
+
+          <article class="info-card">
+            <h3>No performance. No pressure.</h3>
+            <p>Our gatherings are relaxed, participatory, family-oriented, and centered around relationship with God and one another.</p>
+          </article>
+
+          <article class="info-card">
+            <h3>Real homes. Real people.</h3>
+            <p>A house church should feel like family before it feels like a program. The center is shared life, prayer, Scripture, and honest relationship.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="expect" class="expect-section">
+      <div class="container">
+        <div class="section-head" data-animate>
+          <div>
+            <div class="eyebrow dark">What to expect</div>
+            <h2>A gathering that feels human.</h2>
+          </div>
+          <p>Most visitors are nervous before trying something new. This section removes fear by answering simple questions before people reach out.</p>
+        </div>
+
+        <div class="expect-grid" data-animate>
+          <article class="expect-card"><span>01</span><h3>Shared meals</h3><p>We often begin around a table because relationship grows through ordinary moments.</p></article>
+          <article class="expect-card"><span>02</span><h3>Open Scripture</h3><p>We talk about Jesus, Scripture, and real life in a way people can participate in.</p></article>
+          <article class="expect-card"><span>03</span><h3>Prayer and care</h3><p>We slow down enough to pray, listen, encourage, and carry one another.</p></article>
+          <article class="expect-card"><span>04</span><h3>Kids welcome</h3><p>Families are not treated like an interruption. Children are part of real community.</p></article>
+          <article class="expect-card"><span>05</span><h3>No spotlight</h3><p>You will not be embarrassed or forced to talk. Come, observe, and get comfortable.</p></article>
+          <article class="expect-card"><span>06</span><h3>Relaxed homes</h3><p>Not a stage. Not a show. A simple place to know God and be known by people.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kids" class="family-section">
+      <div class="container family-grid">
+        <div class="family-content" data-animate>
+          <div class="eyebrow dark">Kids & families welcome</div>
+          <h2>Whole families can belong here.</h2>
+          <p>House church should not feel like a polished event where families are an interruption. Children, parents, singles, and grandparents all matter because real community includes real life.</p>
+          <div class="family-list">
+            <span>Relaxed environment</span>
+            <span>Children are welcome</span>
+            <span>No pressure to perform</span>
+          </div>
+        </div>
+        <figure class="family-photo" data-animate>
+          <img src="assets/hero-outdoor.jpg" data-remote="https://acts242now.org/wp-content/uploads/2026/05/Screenshot_20260427_140919_GroupMe.jpg" alt="Families spending time together outdoors" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="life" class="life-section">
+      <div class="container life-grid">
+        <div class="life-copy" data-animate>
+          <div class="eyebrow">What this looks like</div>
+          <h2>Less like an institution. More like family.</h2>
+          <p>We are learning to live as a people connected to Jesus, shaped by love, and committed to walking with one another in everyday life.</p>
+
+          <div class="life-points">
+            <article><strong>Family</strong><span>A place to be known, cared for, and strengthened.</span></article>
+            <article><strong>Body</strong><span>Every person has value, presence, and a meaningful role.</span></article>
+            <article><strong>Prayer</strong><span>We carry real needs together and look to Jesus as our source.</span></article>
+            <article><strong>Mission</strong><span>Kingdom life is meant to be lived in ordinary daily moments.</span></article>
+          </div>
+        </div>
+
+        <div class="life-images" data-animate>
+          <!-- Left image stays fixed as requested -->
+          <figure class="life-static">
+            <img src="assets/family.jpg" data-remote="https://acts242now.org/wp-content/uploads/2026/05/Image-19.jpg" alt="People gathered together in a home" />
+          </figure>
+
+          <!-- Right two boxes rotate images one after another -->
+          <figure class="life-rotator" data-rotator="top">
+            <div class="rotator-slide is-active" style="background-image:url('assets/group.jpg')">
+              <img src="https://acts242now.org/wp-content/uploads/2026/05/Image-2-1024x572.jpeg" alt="Friends smiling together" />
+            </div>
+            <div class="rotator-slide" style="background-image:url('assets/two-women.jpg')">
+              <img src="https://acts242now.org/wp-content/uploads/2026/05/Image-11-765x1024.jpeg" alt="Two people smiling" />
+            </div>
+            <div class="rotator-slide" style="background-image:url('assets/team.jpg')">
+              <img src="https://acts242now.org/wp-content/uploads/2026/05/Image-19.jpg" alt="Group photo" />
+            </div>
+          </figure>
+
+          <figure class="life-rotator" data-rotator="bottom">
+            <div class="rotator-slide is-active" style="background-image:url('assets/outdoor.jpg')">
+              <img src="https://acts242now.org/wp-content/uploads/2026/05/Screenshot_20260427_140919_GroupMe.jpg" alt="Family outdoors together" />
+            </div>
+            <div class="rotator-slide" style="background-image:url('assets/selfie.jpg')">
+              <img src="https://acts242now.org/wp-content/uploads/2026/05/Image-2-1024x572.jpeg" alt="Friends taking a selfie" />
+            </div>
+            <div class="rotator-slide" style="background-image:url('assets/meeting.jpg')">
+              <img src="https://acts242now.org/wp-content/uploads/2026/05/Image-10.jpeg" alt="People around a table" />
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-section">
+      <div class="container">
+        <div class="section-head" data-animate>
+          <div>
+            <div class="eyebrow dark">Human trust</div>
+            <h2>The feeling people should remember.</h2>
+          </div>
+          <p>These short trust lines can later be replaced with real member testimonials. They show the emotional goal of the redesign.</p>
+        </div>
+
+        <div class="quote-grid" data-animate>
+          <article><span>“</span><p>I finally felt known, not just counted.</p><small>A visiting family</small></article>
+          <article><span>“</span><p>This was the first time church felt like family.</p><small>A local believer</small></article>
+          <article><span>“</span><p>My children actually felt welcomed here.</p><small>A parent in Gwinnett</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-banner" aria-label="Community invitation">
+      <div class="container">
+        <div class="story-card" data-animate>
+          <img src="assets/team.jpg" data-remote="https://acts242now.org/wp-content/uploads/2026/05/Image-19.jpg" alt="House church community gathered together" />
+          <div class="story-overlay"></div>
+          <div class="story-content">
+            <div class="eyebrow">Belonging starts simply</div>
+            <h2>Come share life around the table.</h2>
+            <p>One visit can become the beginning of real connection, prayer, encouragement, and Kingdom family.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="visit-section">
+      <div class="container">
+        <div class="visit-card" data-animate>
+          <img src="assets/meal.jpg" data-remote="https://acts242now.org/wp-content/uploads/2026/05/Image-10.jpeg" alt="People sharing a meal" />
+          <div class="visit-overlay"></div>
+          <div class="visit-content">
+            <img src="assets/logo-white.png" alt="Gwinnett Fellowship" class="visit-logo" />
+            <h2>You were not created to do life alone.</h2>
+            <p>Come be part of a people learning to live from Jesus together. Reach out, ask questions, or plan a simple first visit.</p>
+            <div class="hero-actions center">
+              <a class="btn" href="mailto:vince@acts242now.org">Email Us</a>
+              <a class="btn btn-light" href="tel:14044056358">Call 404-405-6358</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/logo-white.png" alt="Gwinnett Fellowship" class="footer-logo" />
+        <p>Gwinnett Fellowship is a people learning to live in real relationship with God through Jesus — sharing meals, prayer, Scripture, and life together.</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <a href="#welcome">Come & See</a>
+        <a href="#expect">What To Expect</a>
+        <a href="#life">Our Life</a>
+        <a href="#kids">Kids & Families</a>
+        <a href="#visit">Contact</a>
+      </div>
+      <div>
+        <strong>Contact Info</strong>
+        <a href="mailto:vince@acts242now.org">vince@acts242now.org</a>
+        <a href="tel:14044056358">404-405-6358</a>
+        <p>1000 Peachtree Industrial Blvd, Suite 6-205<br>Suwanee, GA 30024</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
